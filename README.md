@@ -18,8 +18,8 @@
 ## 🚀 Uso Rápido
 
 ### Local
-1.  `git clone <URL_REPO>`
-2.  `cd <NOMBRE_REPO>`
+1.  `git clone https://github.com/franperezec/ecuador-economic-assistant.git`
+2.  `cd ecuador-economic-assistant`
 3.  `python -m venv venv && source venv/bin/activate` (Win: `venv\Scripts\activate`)
 4.  `pip install -r requirements.txt`
 5.  (Opcional) Crear `.env` con `ANTHROPIC_API_KEY="tu_clave_sk-ant..."`
